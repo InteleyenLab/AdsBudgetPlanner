@@ -10,8 +10,7 @@ El equipo necesita comparar presupuesto, CPC, tasa de lead y valor esperado sin 
 
 - `src/ads_budget_planner/calculator.py`: modelo inmutable de campaña.
 - `src/ads_budget_planner/cli.py`: interfaz de línea de comandos.
-- `tests/test_calculator.py`: casos de cálculo y división segura.
-- `index.html`: demo visual rápida del mismo concepto.
+- `tests/test_calculator.py`: pruebas de cálculo y división segura.
 
 ## Uso
 
